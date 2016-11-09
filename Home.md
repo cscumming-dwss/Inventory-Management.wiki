@@ -3,3 +3,4 @@
 
 [Development Activity This Week](https://github.com/cscumming-dwss/Inventory-Management/pulse)
 
+[Open Issues](https://github.com/cscumming-dwss/Inventory-Management/issues)
