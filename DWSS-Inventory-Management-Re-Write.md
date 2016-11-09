@@ -1,6 +1,4 @@
-## Project Activity and Status Page##
 
-***
 
 Here are some quick links to see what is going on in development.
 
