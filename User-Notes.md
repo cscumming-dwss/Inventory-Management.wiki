@@ -28,9 +28,9 @@ The Import button will allow you to select the .xlsx file that you would like to
 
 For Import, you may do a mass import of many items, both new and updated information for items already in the database. Please carefully read the IMPORT section below for further details.
 
-If all the items are new do not include an 'Id' column in the .xlsx file.
+* If all the items are new do not include an 'Id' column in the .xlsx file.
 
-If the items are already in the database an 'Id' column must be present in the .xlsx file.
+* If the items are already in the database an 'Id' column must be present in the .xlsx file.
 
-If you are doing a large mass update of mixed new and existing items simply do not fill in the 'Id' column for the new items, the database will generate a unique id for it. We will be using this until I can verify that either bar codes or property tags of serial codes are indeed unique. Unfortunately right now we have some duplicates here and there.
+* If you are doing a large mass update of mixed new and existing items simply do not fill in the 'Id' column for the new items, the database will generate a unique id for it. We will be using this until I can verify that either bar codes or property tags of serial codes are indeed unique. Unfortunately right now we have some duplicates here and there.
 
