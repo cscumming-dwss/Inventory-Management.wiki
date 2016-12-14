@@ -14,8 +14,17 @@ The Date filter has two entry boxes that allow the user to specify a min and a m
 
 ## IMPORT AND EXPORT
 The application has the ability to Import and Export Excel files(.xlsx only). 
-**The procedure that differs from the old application:** If you want to update items already in the database you must include a column labelled "Id".
-The Id is the key from the database. **_You may obtain the Id finding the item in the grid and making sure the 'Id' column is visible._**. You may either just copy the id or make sure the item is included in and export.
+**This procedure differs from the previous application:** 
+**If you want to update items already in the database you must include a column labelled "Id".**
+The Id is the key from the database. 
+**_You may obtain the Id finding the item in the grid and making sure the 'Id' column is visible._**. 
+You may either just copy the id or make sure the item is included in and export.
+
+### EXPORT
+The Export Button will export whatever is currently showing in the grid. So to reduce the size of the Export File carefully sort and filter your selections before exporting. Clicking on the Export button will bring up the usual File System selection dialog where you can name and place your export file in the desired location
+
+### IMPORT
+The Import button will allow you to select the .xlsx file that you would like to import. Please make sure the first row has the correct column names. For a reference please see K:\AC\AAIV\Inventory\Inventory Database spreadsheet column titles.pdf. For a Template use: K:\AC\AAIV\Inventory\DWSS Inventory Imports\Blank Format 150630.xlsx. Not using the correct names will cause your import to fail.
 
 For Import, you may do a mass import of many items, both new and updated information for items already in the database. Please carefully read the IMPORT section below for further details.
 
@@ -24,10 +33,4 @@ If all the items are new do not include an 'Id' column in the .xlsx file.
 If the items are already in the database an 'Id' column must be present in the .xlsx file.
 
 If you are doing a large mass update of mixed new and existing items simply do not fill in the 'Id' column for the new items, the database will generate a unique id for it. We will be using this until I can verify that either bar codes or property tags of serial codes are indeed unique. Unfortunately right now we have some duplicates here and there.
-
-### EXPORT
-The Export Button will export whatever is currently showing in the grid. So to reduce the size of the Export File carefully sort and filter your selections before exporting. Clicking on the Export button will bring up the usual File System selection dialog where you can name and place your export file in the desired location
-
-### IMPORT
-The Import button will allow you to select the .xlsx file that you would like to import. Please make sure the first row has the correct column names. For a reference please see K:\AC\AAIV\Inventory\Inventory Database spreadsheet column titles.pdf. For a Template use: K:\AC\AAIV\Inventory\DWSS Inventory Imports\Blank Format 150630.xlsx. Not using the correct names will cause your import to fail.
 
