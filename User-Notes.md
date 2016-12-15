@@ -10,15 +10,15 @@ This Simple string filter for matching items that start with or contain a specif
 ####Numeric Filter
 The numeric filter has two entry boxes that allow the user to specify a min and a max filter value. A values between the minimum and maximum will be displayed. Example entering a '1' in the left box and a '50' in the right box under Heat Ticket will filter the Grid so that only rows with Heat Tickets between 1 and 50 are displayed.
 ####Date Filter
-The Date filter has two entry boxes that allow the user to specify a min and a max date filter value. The user can also choose a date by clicking on the calendar icon in the field. A values between the minimum and maximum will be displayed. Example entering a '1/1/01' in the left box and a '12/07/07' in the right box under DateEntered will filter the Grid so that only rows between those dates are displayed.
+The Date filter has two entry boxes that allow the user to specify a min and a max date filter value. The user can also choose a date by clicking on the calendar icon in the field. Values between the minimum and maximum will be displayed. Example entering a '1/1/01' in the left box and a '12/07/07' in the right box under DateEntered will filter the Grid so that only rows between those dates are displayed.
 
 ## IMPORT AND EXPORT
 The application has the ability to Import and Export Excel files(.xlsx only). 
 **This procedure differs from the previous application:** 
 **If you want to update items already in the database you must include a column labelled "Id".**
 The Id is the key from the database. 
-**_You may obtain the Id finding the item in the grid and making sure the 'Id' column is visible._**. 
-You may either just copy the id or make sure the item is included in and export.
+**_You may obtain the Id by finding the item in the grid and making sure the 'Id' column is visible._**. 
+You may either just copy the id or make sure the item is included in an export.
 
 ### EXPORT
 The Export Button will export whatever is currently showing in the grid. So to reduce the size of the Export File carefully sort and filter your selections before exporting. Clicking on the Export button will bring up the usual File System selection dialog where you can name and place your export file in the desired location
