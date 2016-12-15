@@ -12,6 +12,13 @@ The numeric filter has two entry boxes that allow the user to specify a min and 
 ####Date Filter
 The Date filter has two entry boxes that allow the user to specify a min and a max date filter value. The user can also choose a date by clicking on the calendar icon in the field. Values between the minimum and maximum will be displayed. Example entering a '1/1/01' in the left box and a '12/07/07' in the right box under DateEntered will filter the Grid so that only rows between those dates are displayed.
 
+### COLUMN HIDING
+All the columns can be included or not in the Grid Display. Click on the small lined box in the upper left corner of the grid. A drop down list of the column names will appear. Right-Click on the Column names to check/un-check them. Unchecked names will not appear in the Grd.
+
+### COLUMN RE-ORDERING and RE-SIZING
+All the columns in the Grid can be re-orderd and sized to your preference.
+
+
 ## IMPORT AND EXPORT
 The application has the ability to Import and Export Excel files(.xlsx only). 
 **This procedure differs from the previous application:** 
