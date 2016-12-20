@@ -13,7 +13,7 @@ The numeric filter has two entry boxes that allow the user to specify a min and 
 The Date filter has two entry boxes that allow the user to specify a min and a max date filter value. The user can also choose a date by clicking on the calendar icon in the field. Values between the minimum and maximum will be displayed. Example entering a '1/1/01' in the left box and a '12/07/07' in the right box under DateEntered will filter the Grid so that only rows between those dates are displayed.
 
 ### Column Hiding
-All the columns can be included or not in the Grid Display. Click on the small lined box in the upper left corner of the grid. A drop down list of the column names will appear. Right-Click on the Column names to check/un-check them. Unchecked names will not appear in the Grid.
+All the columns can be included or not in the Grid Display. Click on the small lined box in the upper right corner of the grid. A drop down list of the column names will appear. Right-Click on the Column names to check/un-check them. Unchecked names will not appear in the Grid.
 
 ### Column Re-Ordering and Re-Sizing
 All the columns in the Grid can be re-ordered and sized to your preference.
